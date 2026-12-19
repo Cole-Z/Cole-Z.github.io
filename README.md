@@ -1,25 +1,27 @@
 # Cole Zill Portfolio
 
-Personal portfolio landing page for software, systems, and security engineering work.
+Personal portfolio landing page for GRC, security, and software engineering work.
 
 Live site: [https://cole-z.github.io/](https://cole-z.github.io/)
 
 ## Overview
 
-This is a static HTML/CSS/JavaScript portfolio page with a 90s-inspired software/security aesthetic, responsive layout, and light/dark theme toggle.
-
+This is a static HTML/CSS/JavaScript portfolio page with a software/security aesthetic, responsive layout, and light/dark theme toggle. GitHub Pages serves the repository root.
 
 ## Files
 
 - `index.html` - main portfolio page
 - `styles.css` - responsive styling and light/dark themes
 - `script.js` - theme toggle behavior
-- `assets/cole-zill-resume.docx` - downloadable resume
+- `assets/cole_zill_cv_2026.pdf` - downloadable resume
+- `favicon.svg` - site icon
 
+## Local preview
 
-
-```html
-<link rel="stylesheet" href="./styles.css?v=20260511-3">
+```bash
+python3 -m http.server 8000
 ```
 
-Then commit the updated `index.html` and `styles.css` again.
+Then open `http://localhost:8000`.
+
+When CSS or JavaScript changes, bump the cache-busting query string in `index.html`.
